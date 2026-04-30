@@ -1,0 +1,14 @@
+C:\Users\Kenchik\RiderProjects\automation\automation\obj\Debug\net8.0\automation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kenchik\RiderProjects\automation\automation\obj\Debug\net8.0\automation.AssemblyInfoInputs.cache
+C:\Users\Kenchik\RiderProjects\automation\automation\obj\Debug\net8.0\automation.AssemblyInfo.cs
+C:\Users\Kenchik\RiderProjects\automation\automation\obj\Debug\net8.0\automation.csproj.CoreCompileInputs.cache
+C:\Users\Kenchik\RiderProjects\automation\automation\bin\Debug\net8.0\automation.exe
+C:\Users\Kenchik\RiderProjects\automation\automation\bin\Debug\net8.0\automation.deps.json
+C:\Users\Kenchik\RiderProjects\automation\automation\bin\Debug\net8.0\automation.runtimeconfig.json
+C:\Users\Kenchik\RiderProjects\automation\automation\bin\Debug\net8.0\automation.dll
+C:\Users\Kenchik\RiderProjects\automation\automation\bin\Debug\net8.0\automation.pdb
+C:\Users\Kenchik\RiderProjects\automation\automation\obj\Debug\net8.0\automation.dll
+C:\Users\Kenchik\RiderProjects\automation\automation\obj\Debug\net8.0\refint\automation.dll
+C:\Users\Kenchik\RiderProjects\automation\automation\obj\Debug\net8.0\automation.pdb
+C:\Users\Kenchik\RiderProjects\automation\automation\obj\Debug\net8.0\automation.genruntimeconfig.cache
+C:\Users\Kenchik\RiderProjects\automation\automation\obj\Debug\net8.0\ref\automation.dll
